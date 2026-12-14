@@ -123,7 +123,7 @@ status: Strengthening core fundamentals & preparing for internship opportunities
       <p><b>Cloud-Native Enterprise E-Commerce Platform</b></p>
       <p>An omni-channel marketplace platform connecting regional stores across India with event-driven Kafka messaging, OpenSearch catalog indexing, and real-time inventory sync.</p>
       <p><b>💻 Tech:</b> <code>Python, Flask 3.0, PostgreSQL, SQLite, Apache Kafka</code></p>
-      <p><b>🔥 Activity:</b> <img src="https://img.shields.io/badge/My_Commits-54_Commits-00FF99?style=flat-square&logo=git&logoColor=0D1117" alt="Commits" /></p>
+      <p><b>🔥 Activity:</b> <img src="https://img.shields.io/badge/My_Commits-55_Commits-00FF99?style=flat-square&logo=git&logoColor=0D1117" alt="Commits" /></p>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white" alt="Kafka" /></p>
       <p>
         <a href="https://github.com/ayush35099-cloud/BharatStore">
@@ -136,7 +136,7 @@ status: Strengthening core fundamentals & preparing for internship opportunities
       <p><b>Clinical ML Decision-Support Platform</b></p>
       <p>An applied machine learning decision-support platform designed to assist healthcare workers in primary health centres detect early physiological markers of CKD using 24 clinical parameters.</p>
       <p><b>💻 Tech:</b> <code>Python 3.10+, Flask 3.0, Scikit-Learn 1.7, Clinical ML</code></p>
-      <p><b>🔥 Activity:</b> <img src="https://img.shields.io/badge/My_Commits-20_Commits-00FF99?style=flat-square&logo=git&logoColor=0D1117" alt="Commits" /></p>
+      <p><b>🔥 Activity:</b> <img src="https://img.shields.io/badge/My_Commits-22_Commits-00FF99?style=flat-square&logo=git&logoColor=0D1117" alt="Commits" /></p>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Scikit-Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" /> <img src="https://img.shields.io/badge/Clinical ML-00FF99?style=flat-square&logo=python&logoColor=0D1117" alt="Clinical ML" /></p>
       <p>
         <a href="https://github.com/ayush35099-cloud/Ckd-Screening-System">
