@@ -42,13 +42,13 @@ passions:
 status: Strengthening core fundamentals & preparing for internship opportunities
 ```
 
-- 🎓 **Education:** 2nd Year B.Tech Student specializing in **Artificial Intelligence & Machine Learning (AIML)**
-- 📍 **Location:** India
-- 💡 **Passion:** Software engineering, algorithmic problem solving, and transforming conceptual ideas into robust software
-- 🛠️ **Current Focus:** Strengthening core computer science fundamentals, mastering Data Structures & Algorithms, and engineering production-ready applications
-- 🚀 **Exploration:** Applied AI/ML models, scalable web architectures, and modern cloud technologies
-- 🎯 **Career Objective:** Seeking software development and engineering internship opportunities to create meaningful impact
-- ⚡ **Philosophy:** Constantly learning, experimenting, and refining code quality every single day
+-  **Education:** 2nd Year B.Tech Student specializing in **Artificial Intelligence & Machine Learning (AIML)**
+-  **Location:** India
+-  **Passion:** Software engineering, algorithmic problem solving, and transforming conceptual ideas into robust software
+-  **Current Focus:** Strengthening core computer science fundamentals, mastering Data Structures & Algorithms, and engineering production-ready applications
+-  **Exploration:** Applied AI/ML models, scalable web architectures, and modern cloud technologies
+-  **Career Objective:** Seeking software development and engineering internship opportunities to create meaningful impact
+-  **Philosophy:** Constantly learning, experimenting, and refining code quality every single day
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ayush35099-cloud/ayush35099-cloud/main/assets/separator.svg" width="100%" alt="Divider" />
@@ -108,7 +108,7 @@ status: Strengthening core fundamentals & preparing for internship opportunities
   <img src="https://raw.githubusercontent.com/ayush35099-cloud/ayush35099-cloud/main/assets/separator.svg" width="100%" alt="Divider" />
 </p>
 
-## 🚀 Featured Projects – 2×2 Activity Grid
+
 
 <!-- PROJECTS-START -->
 
